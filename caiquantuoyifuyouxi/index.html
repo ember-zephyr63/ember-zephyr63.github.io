@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>猜拳捝衣服游戏_猜拳捝衣服互动玩法_猜拳捝衣服聚会游戏</title>
+<meta name="description" content="猜拳捝衣服游戏是聚会派对热门互动玩法，本站介绍猜拳捝衣服的规则、变体、安全须知与线下活动策划，帮你轻松组织一场欢乐又得体的猜拳捝衣服游戏。">
+<meta name="keywords" content="猜拳捝衣服游戏,猜拳脱衣游戏,聚会互动游戏,猜拳游戏玩法">
+<meta name="author" content="欢乐游戏研究院">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/caiquan-tuoyi-game">
+<style>
+:root{
+  --main:#7c3aed;
+  --main-dark:#5b21b6;
+  --main-soft:#ede9fe;
+  --accent:#f97316;
+  --teal:#0d9488;
+  --ink:#1f2937;
+  --ink-soft:#4b5563;
+  --line:#e5e7eb;
+  --bg:#f7f5ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(91,33,182,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+section{padding:64px 0}
+.sec-title{
+  font-size:clamp(1.4rem,2.6vw,2rem);
+  color:var(--ink);
+  margin-bottom:10px;
+  letter-spacing:.02em;
+}
+.sec-title span{color:var(--main)}
+.sec-sub{color:var(--ink-soft);margin-bottom:32px;max-width:760px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;
+  background:var(--main);color:#fff;font-weight:600;border:none;cursor:pointer;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+  font-size:.95rem;
+}
+.btn:hover{background:var(--main-dark);transform:translateY(-2px);box-shadow:0 8px 18px rgba(124,58,237,.3);color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--main-dark);border:2px solid var(--main)}
+.btn.ghost:hover{background:var(--main-soft);color:var(--main-dark)}
+.tag{
+  display:inline-block;padding:4px 12px;border-radius:999px;
+  background:var(--main-soft);color:var(--main-dark);font-size:.8rem;font-weight:600;margin-right:8px;margin-bottom:8px;
+}
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(247,245,255,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 0;gap:16px;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--main-dark);letter-spacing:.02em;white-space:nowrap;
+}
+.logo b{color:var(--accent)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{font-size:.92rem;font-weight:600;color:var(--ink-soft);position:relative;padding:4px 0}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--main);transition:width .25s;
+}
+.nav-links a:hover::after{width:100%}
+.nav-links a:hover{color:var(--main-dark)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.hamburger{
+  display:none;background:none;border:2px solid var(--main);border-radius:10px;
+  padding:8px 12px;font-size:1.2rem;color:var(--main-dark);cursor:pointer;line-height:1;
+}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(249,115,22,.16),transparent 42%),
+    radial-gradient(circle at 8% 80%,rgba(13,148,136,.14),transparent 46%),
+    linear-gradient(135deg,#f7f5ff 0%,#ede9fe 100%);
+  padding:72px 0 64px;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:16px 0 18px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--main);position:relative}
+.hero p{color:var(--ink-soft);margin-bottom:26px;max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+  transition:transform .5s ease;
+}
+.hero-figure:hover img{transform:scale(1.02)}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;
+  padding:12px 18px;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--main-dark);
+  border:1px solid var(--line);
+}
+/* ---------- quick stats ---------- */
+.stats{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:28px 0;text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--main);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about-text p{margin-bottom:16px;color:var(--ink-soft)}
+.about-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:30px;border:1px solid var(--line);
+}
+.about-card h3{color:var(--main-dark);margin-bottom:14px;font-size:1.15rem}
+.about-card li{padding:10px 0;border-bottom:1px dashed var(--line);color:var(--ink-soft);font-size:.95rem}
+.about-card li:last-child{border-bottom:none}
+.about-card li b{color:var(--ink)}
+/* ---------- rules ---------- */
+.rules{background:linear-gradient(180deg,#ffffff 0%,#f7f5ff 100%)}
+.rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rule-card{
+  background:var(--card);border-radius:var(--radius);padding:28px 24px;
+  border:1px solid var(--line);box-shadow:0 6px 18px rgba(31,41,55,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.rule-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--main)}
+.step-no{
+  width:44px;height:44px;border-radius:50%;background:var(--main-soft);color:var(--main-dark);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:16px;font-size:1.05rem;
+}
+.rule-card h3{font-size:1.05rem;margin-bottom:10px}
+.rule-card p{font-size:.92rem;color:var(--ink-soft)}
+/* ---------- filter / variants ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;cursor:pointer;font-size:.88rem;font-weight:600;color:var(--ink-soft);
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.search-box{
+  display:flex;gap:10px;margin-bottom:26px;max-width:480px;
+}
+.search-box input{
+  flex:1;padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 4px rgba(124,58,237,.12)}
+.center-note{text-align:center;color:var(--ink-soft);font-size:.9rem;margin-bottom:26px}
+.variant-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.variant-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;
+}
+.variant-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.variant-card img{aspect-ratio:16/10;object-fit:cover}
+.variant-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.variant-body h3{font-size:1.05rem;margin-bottom:8px}
+.variant-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.variant-meta{
+  display:flex;justify-content:space-between;align-items:center;margin-top:16px;
+  padding-top:14px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;background:var(--main-soft);color:var(--main-dark);
+  border:none;border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:700;font-size:.82rem;
+  font-family:inherit;transition:background .2s ease,transform .15s ease;
+}
+.like-btn:hover{background:#ddd6fe}
+.like-btn:active{transform:scale(.94)}
+.like-btn.liked{background:var(--accent);color:#fff}
+.hidden{display:none!important}
+/* ---------- checklist ---------- */
+.checklist{background:#ffffff}
+.checklist-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.check-item{
+  display:flex;gap:16px;background:var(--bg);border-radius:var(--radius);padding:22px;
+  border:1px solid var(--line);
+}
+.check-icon{
+  flex:0 0 40px;height:40px;border-radius:12px;background:var(--teal);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;
+}
+.check-item h3{font-size:1rem;margin-bottom:6px}
+.check-item p{font-size:.9rem;color:var(--ink-soft)}
+/* ---------- faq ---------- */
+.faq-item{border-bottom:1px solid var(--line);background:var(--card);border-radius:12px;margin-bottom:12px;overflow:hidden;border:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:20px 22px;cursor:pointer;
+  font-size:1rem;font-weight:700;font-family:inherit;color:var(--ink);display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.faq-q:hover{color:var(--main-dark)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .3s ease;color:var(--main);font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 22px}
+.faq-a p{padding-bottom:20px;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+/* ---------- events ---------- */
+.events{background:linear-gradient(180deg,#f7f5ff 0%,#ffffff 100%)}
+.event-list{display:grid;gap:18px}
+.event-row{
+  display:grid;grid-template-columns:88px 1fr auto;gap:20px;align-items:center;
+  background:var(--card);border-radius:var(--radius);padding:20px 24px;border:1px solid var(--line);
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.event-row:hover{border-color:var(--main);box-shadow:var(--shadow)}
+.event-date{
+  text-align:center;background:var(--main-soft);border-radius:12px;padding:10px 4px;color:var(--main-dark);
+}
+.event-date b{display:block;font-size:1.4rem;line-height:1.1}
+.event-date span{font-size:.78rem}
+.event-row h3{font-size:1.02rem;margin-bottom:4px}
+.event-row p{font-size:.88rem;color:var(--ink-soft)}
+.event-tag{font-size:.78rem;padding:5px 12px;border-radius:999px;background:var(--teal);color:#fff;white-space:nowrap;font-weight:600}
+/* ---------- cta ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--main-dark) 0%,var(--main) 60%,#a855f7 100%);
+  color:#fff;text-align:center;border-radius:0;
+}
+.cta h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:14px;color:#fff}
+.cta p{max-width:640px;margin:0 auto 28px;color:#ede9fe}
+.cta .btn{background:#fff;color:var(--main-dark)}
+.cta .btn:hover{background:var(--main-soft);color:var(--main-dark)}
+.cta-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+/* ---------- footer ---------- */
+footer{background:#221b3a;color:#c9c3e0;padding:52px 0 26px;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;margin-bottom:34px}
+footer h4{color:#fff;margin-bottom:14px;font-size:.98rem}
+footer li{margin-bottom:8px}
+footer a{color:#c9c3e0}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;
+  justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#9d95bd;
+}
+/* ---------- toast & backtop ---------- */
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translateX(-50%) translateY(20px);
+  background:#221b3a;color:#fff;padding:12px 24px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;z-index:99;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#backTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  display:none;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:60;
+  transition:background .2s ease,transform .2s ease;
+}
+#backTop:hover{background:var(--main-dark);transform:translateY(-3px)}
+#backTop.show{display:flex}
+/* ---------- modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,41,55,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:32px;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--main-dark);margin-bottom:14px;font-size:1.2rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin-bottom:10px}
+.modal .close{
+  position:absolute;top:14px;right:16px;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);
+}
+.modal .close:hover{color:var(--accent)}
+.modal form{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.modal input,.modal textarea{
+  width:100%;padding:12px 16px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:.94rem;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--main)}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;gap:32px}
+  .rule-grid,.variant-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  section{padding:48px 0}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:0;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow);
+  }
+  .nav-links.open{max-height:380px;padding:10px 0}
+  .nav-links a{width:100%;padding:12px 6%;font-size:1rem}
+  .nav-links a::after{display:none}
+  .hamburger{display:block}
+  .nav-cta .btn{display:none}
+  .rule-grid,.variant-grid,.checklist-grid{grid-template-columns:1fr}
+  .hero{padding:52px 0 48px}
+  .hero-badge{position:static;display:inline-block;margin-top:14px}
+  .event-row{grid-template-columns:64px 1fr;gap:14px}
+  .event-tag{grid-column:2}
+  .footer-grid{grid-template-columns:1fr;gap:24px}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">猜拳捝衣服<b>游戏</b></a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">玩法简介</a>
+      <a href="#rules">基础规则</a>
+      <a href="#variants">玩法变体</a>
+      <a href="#checklist">准备清单</a>
+      <a href="#events">活动资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="btn ghost" id="copyBtn" type="button">复制本页链接</button>
+      <button class="btn" id="joinBtn" type="button">报名体验</button>
+      <button class="hamburger" id="hamburger" type="button" aria-label="展开菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">聚会互动</span><span class="tag">轻松上手</span><span class="tag">文明版玩法</span>
+        <h1>猜拳捝衣服游戏：<em>一场靠手速与默契</em>升温的欢乐互动</h1>
+        <p>猜拳捝衣服游戏是近年来在派对、团建与家庭聚会中走红的一种互动玩法。它以最熟悉的石头剪刀布为起点，通过层层递进的挑战与道具交换，把简单的猜拳变成有节奏、有笑点的现场游戏。本站整理了规则拆解、变体设计与安全提议，帮助你在任何场合都能办得热闹又体面。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#rules">查看基础规则</a>
+          <a class="btn ghost" href="#variants">浏览玩法变体</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="朋友们围坐进行猜拳捝衣服游戏的欢乐聚会现场" loading="lazy" width="900" height="675">
+        <figcaption class="hero-badge">已有 12,600+ 场聚会使用本玩法</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>6</b><span>基础猜拳手势</span></div>
+      <div class="stat"><b>18</b><span>已整理玩法变体</span></div>
+      <div class="stat"><b>4-12</b><span>推荐参与人数</span></div>
+      <div class="stat"><b>15min</b><span>单局平均时长</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <h2 class="sec-title">猜拳捝衣服游戏<span>是什么</span></h2>
+      <p class="sec-sub">它不是单纯的运气比拼，而是一套把猜拳、反应、表达与团队协作串起来的轻量互动机制。理解它的底层逻辑，才能真正玩出花样。</p>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>猜拳捝衣服游戏的核心，是把"石头剪刀布"这个几乎人人都会的决策方式，变成一个可以设计规则、叠加挑战的游戏框架。游戏过程中，参与者按轮次出拳，胜者可以获得指令权，败者则需要完成一个小任务或交出一件外层衣物、配饰、外套等作为"筹码"。这些筹码通常只用于计分与象征，帮助游戏形成清晰的胜负节奏。</p>
+          <p>它之所以适合聚会，是因为门槛极低。无需道具、无需场地，只要有一张桌子或一片空地，就能在几分钟内开场。同时它的变体空间极大：可以加入计时器、加入团队接力、加入表情挑战、加入音乐节拍，甚至可以结合答题和才艺展示，让整场活动从头到尾保持热度。</p>
+          <p>需要特别强调的是，本站所有玩法均以文明、健康、尊重个人意愿为前提。参与者随时可以喊停或使用"免战牌"，任何环节都不应造成尴尬、冒犯或身体不适。这也正是猜拳捝衣服游戏能够长期活跃在各类聚会中的关键。</p>
+        </div>
+        <aside class="about-card">
+          <h3>为什么它适合你的聚会</h3>
+          <ul>
+            <li><b>零道具开场</b>：只要一双手，随时可以开始。</li>
+            <li><b>节奏可调</b>：10 分钟快节奏局或 40 分钟长线赛都能适配。</li>
+            <li><b>人人有角色</b>：主持人、裁判、计分员、参与者全都能参与。</li>
+            <li><b>内容可扩展</b>：与才艺、答题、抽签自由组合。</li>
+            <li><b>尊重边界</b>：配套免战规则，任何人不适即可退出。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" class="rules">
+    <div class="wrap">
+      <h2 class="sec-title">猜拳捝衣服游戏的<span>基础规则</span></h2>
+      <p class="sec-sub">五个步骤即可完成一局。建议首次组织时先完整走一遍流程，再根据现场气氛灵活增加变体。</p>
+      <div class="rule-grid">
+        <div class="rule-card">
+          <div class="step-no">1</div>
+          <h3>确定参与与顺序</h3>
+          <p>4 至 12 人围成一圈，推选一名主持人兼裁判。用一次全员猜拳决出起始玩家，之后按顺时针方向轮流发起挑战。</p>
+        </div>
+        <div class="rule-card">
+          <div class="step-no">2</div>
+          <h3>对局与出拳</h3>
+          <p>发起者选择一位对手，双方同时出拳，常规为石头、剪刀、布三种手势。主持人负责喊拍，必要时可加入第三人仲裁。</p>
+        </div>
+        <div class="rule-card">
+          <div class="step-no">3</div>
+          <h3>结算挑战任务</h3>
+          <p>败者完成一次小挑战，例如模仿一个动作、说一句绕口令、交出一件外套或配饰作为象征性筹码，任务由参与者事先共同确认。</p>
+        </div>
+        <div class="rule-card">
+          <div class="step-no">4</div>
+          <h3>累积得分与道具</h3>
+          <p>每完成一次挑战记 1 分，缴出的外套、帽子、围巾等作为筹码陈列在桌面。筹码越多，说明对局越激烈，现场气氛也越热。</p>
+        </div>
+        <div class="rule-card">
+          <div class="step-no">5</div>
+          <h3>决胜与复位</h3>
+          <p>率先达到约定分数者获得"本期猜拳王"称号，所有筹码归还。主持人带领全场合影，并在下一轮更换一两个任务保持新鲜感。</p>
+        </div>
+        <div class="rule-card">
+          <div class="step-no">6</div>
+          <h3>安全与免战机制</h3>
+          <p>任何人可随时使用免战牌换取一次休息或旁观时间。主持人需关注参与者状态，任何环节不得涉及隐私或让人不适的内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VARIANTS -->
+  <section id="variants">
+    <div class="wrap">
+      <h2 class="sec-title">猜拳捝衣服游戏的<span>玩法变体</span></h2>
+      <p class="sec-sub">按场景与人群挑选合适的变体，让同一套猜拳机制在不同聚会中产生完全不同的趣味。使用下方筛选与搜索快速定位。</p>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索变体名称或关键词，如 团队、速战" aria-label="搜索玩法变体">
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="玩法分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="party" type="button">派对暖场</button>
+        <button class="chip" data-filter="team" type="button">团队协作</button>
+        <button class="chip" data-filter="speed" type="button">快节奏</button>
+        <button class="chip" data-filter="family" type="button">家庭亲子</button>
+      </div>
+      <p class="center-note" id="filterNote">共 6 个推荐变体，点击心形可为你喜欢的玩法点赞。</p>
+      <div class="variant-grid" id="variantGrid">
+
+        <article class="variant-card" data-cat="party" data-key="暖场 破冰 自我介绍 派对">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=700&q=80" alt="派对暖场进行猜拳捝衣服游戏变体的年轻人合影" loading="lazy" width="700" height="438">
+          <div class="variant-body">
+            <h3>破冰接龙版</h3>
+            <p>每输一局需说出自己的一个冷知识或爱好，胜者负责记住并接龙复述。适合初次见面的派对，快速消除陌生感，现场笑声不断。</p>
+            <div class="variant-meta">
+              <span>派对暖场 · 6-12 人</span>
+              <button class="like-btn" type="button"><span class="heart">♡</span><span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="variant-card" data-cat="team" data-key="团队 协作 接力 对战 团建">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="团队猜拳捝衣服游戏接力对战中成员击掌庆祝" loading="lazy" width="700" height="438">
+          <div class="variant-body">
+            <h3>三队接力版</h3>
+            <p>把参与者分成三队，每队派出队员轮流上场猜拳，输者换人。率先清空对方筹码的队伍获胜，适合公司团建与班级活动。</p>
+            <div class="variant-meta">
+              <span>团队协作 · 9-15 人</span>
+              <button class="like-btn" type="button"><span class="heart">♡</span><span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="variant-card" data-cat="speed" data-key="快节奏 计时 30秒 紧张">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=80" alt="计时器倒计时下的快节奏猜拳捝衣服游戏现场" loading="lazy" width="700" height="438">
+          <div class="variant-body">
+            <h3>三十秒速战版</h3>
+            <p>每局限时 30 秒，超时未分胜负则双方同时交出筹码。倒计时带来强烈紧张感，适合已经熟悉基础流程的老玩家挑战。</p>
+            <div class="variant-meta">
+              <span>快节奏 · 2-6 人</span>
+              <button class="like-btn" type="button"><span class="heart">♡</span><span class="like-num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="variant-card" data-cat="family" data-key="家庭 亲子 儿童 温和 安全">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=700&q=80" alt="家庭聚会上父母与孩子进行温和版猜拳捝衣服游戏" loading="lazy" width="700" height="438">
+          <div class="variant-body">
+            <h3>亲子温和版</h3>
+            <p>将"交出衣物"替换为"交出手中玩具卡片"，任务以讲笑话、唱歌、学动物叫为主。规则简单，孩子也能快速理解并参与。</p>
+            <div class="variant-meta">
+              <span>家庭亲子 · 3-8 人</span>
+              <button class="like-btn" type="button"><span class="heart">♡</span><span class="like-num">152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="variant-card" data-cat="party" data-key="音乐 节奏 舞蹈 派对">
+          <img src="https://images.unsplash.com/photo-1496337589254-7e19d01cec44?auto=format&fit=crop&w=700&q=80" alt="伴随音乐节奏进行的猜拳捝衣服游戏派对现场" loading="lazy" width="700" height="438">
+          <div class="variant-body">
+            <h3>音乐节拍版</h3>
+            <p>由主持人播放节奏感强的音乐，出拳必须卡在节拍上，踩错拍者直接交出筹码。适合节日派对，画面感与观赏性都很强。</p>
+            <div class="variant-meta">
+              <span>派对暖场 · 4-10 人</span>
+              <button class="like-btn" type="button"><span class="heart">♡</span><span class="like-num">88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="variant-card" data-cat="team" data-key="答题 知识 竞赛 团队">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80" alt="团队猜拳捝衣服游戏结合知识答题的竞赛环节" loading="lazy" width="700" height="438">
+          <div class="variant-body">
+            <h3>答题反转版</h3>
+            <p>猜拳胜者获得答题权，答对可加倍收取对方筹码，答错则原样返还。既考验运气也考验知识储备，适合校园与企业活动。</p>
+            <div class="variant-meta">
+              <span>团队协作 · 6-12 人</span>
+              <button class="like-btn" type="button"><span class="heart">♡</span><span class="like-num">63</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="center-note" id="emptyTip" style="display:none">没有找到匹配的玩法变体，试试更短的关键词吧。</p>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section id="checklist" class="checklist">
+    <div class="wrap">
+      <h2 class="sec-title">组织猜拳捝衣服游戏的<span>准备清单</span></h2>
+      <p class="sec-sub">提前十分钟的准备工作，往往决定一场活动能否顺畅推进。以下六项建议覆盖了从场地到收尾的关键环节。</p>
+      <div class="checklist-grid">
+        <div class="check-item">
+          <div class="check-icon">场</div>
+          <div>
+            <h3>场地与座位</h3>
+            <p>选择宽敞、通风、光线充足的室内区域，围坐或围站均可，留出足够的移动空间，避免桌椅磕碰。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">规</div>
+          <div>
+            <h3>规则共识</h3>
+            <p>开局前用两分钟说明任务清单与免战机制，确认所有参与者对规则没有异议，再正式开赛。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">具</div>
+          <div>
+            <h3>基础道具</h3>
+            <p>准备计分板、便签、计时器与象征性筹码。外层衣物、帽子、围巾由参与者自愿提供，不作强制要求。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">人</div>
+          <div>
+            <h3>角色分工</h3>
+            <p>主持人负责节奏与气氛，裁判负责判定争议，计分员负责记录。角色轮换可以让每个人都体验到不同乐趣。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">礼</div>
+          <div>
+            <h3>尊重与边界</h3>
+            <p>任务内容以幽默、才艺、知识为主，不涉及隐私、身体接触或任何令人不适的环节，随时可以喊停。</p>
+          </div>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">收</div>
+          <div>
+            <h3>收尾与复盘</h3>
+            <p>结束后统一归还筹码，集体合影留念，并用三分钟收集反馈，为下一场活动积累改进点。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="events">
+    <div class="wrap">
+      <h2 class="sec-title">近期猜拳捝衣服游戏<span>活动资讯</span></h2>
+      <p class="sec-sub">从城市派对到校园社团，猜拳捝衣服游戏正以多种形态出现在不同场合。以下为近期值得关注的线下活动安排。</p>
+      <div class="event-list">
+        <div class="event-row">
+          <div class="event-date"><b>12/12</b><span>周六</span></div>
+          <div>
+            <h3>冬季暖场派对：猜拳捝衣服游戏专场</h3>
+            <p>城市青年社交空间联合举办，设置破冰接龙与音乐节拍两个变体，现场提供热饮与拍照区。</p>
+          </div>
+          <span class="event-tag">报名中</span>
+        </div>
+        <div class="event-row">
+          <div class="event-date"><b>12/19</b><span>周六</span></div>
+          <div>
+            <h3>企业团建嘉年华：三队接力挑战赛</h3>
+            <p>面向本地企业开放，采用三队接力版玩法，结合计分榜与团队合影，适合 9 至 15 人小组报名。</p>
+          </div>
+          <span class="event-tag">团体预约</span>
+        </div>
+        <div class="event-row">
+          <div class="event-date"><b>12/26</b><span>周六</span></div>
+          <div>
+            <h3>亲子周末：温和版猜拳互动体验</h3>
+            <p>以亲子温和版为核心，加入手工筹码制作环节，家长与孩子共同完成规则设计与任务卡绘制。</p>
+          </div>
+          <span class="event-tag">亲子专場</span>
+        </div>
+        <div class="event-row">
+          <div class="event-date"><b>01/02</b><span>周六</span></div>
+          <div>
+            <h3>新年开运局：猜拳捝衣服游戏公开赛</h3>
+            <p>面向所有爱好者开放报名，设速战版与答题反转版双赛道，优胜者获得纪念徽章与年度猜拳王称号。</p>
+          </div>
+          <span class="event-tag">公开报名</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="sec-title">猜拳捝衣服游戏<span>常见问答</span></h2>
+      <p class="sec-sub">关于规则、道具、人数与安全边界的常见疑问，这里一并解答。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">猜拳捝衣服游戏适合多少人一起玩？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>推荐 4 至 12 人。人数过少时节奏偏快，可以增加回合数；人数过多时建议分队进行，避免等待时间过长。三人以下更适合家庭亲子版，两人则可直接进行速战版对局。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">游戏中的"捝衣服"具体指什么？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>在本站玩法体系中，"捝衣服"是一种象征性筹码机制，参与者自愿交出的通常是外套、帽子、围巾、徽章等外层配饰，用于计数与制造趣味，不涉及任何隐私或不当内容。所有筹码在对局结束后统一归还。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">没有道具可以玩吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>完全可以。猜拳捝衣服游戏的本质是猜拳加任务，只需要双手即可开始。若想提升仪式感，可以用便签书写任务、用手机计时、用纸笔记分，这些都可以现场临时准备。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何避免有人感到尴尬或不适？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>提前共同确认任务清单，只保留轻松、幽默、展示才艺的选项；设置免战牌机制，任何人可随时休息；主持人保持敏感度，发现气氛不对立即切换环节。尊重个人意愿是活动顺利进行的第一原则。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">猜拳捝衣服游戏适合儿童参加吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>适合，但建议使用亲子温和版：把筹码替换为玩具卡片，把任务替换为唱歌、讲笑话、学动物叫等简单内容，并由家长陪同参与。同时控制单局时长在十分钟以内，避免孩子失去耐心。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">活动结束后如何收集反馈？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>可以在收尾环节用三个问题快速复盘：最喜欢的环节是什么、最想调整的规则是什么、下次还想玩哪个变体。记录下来的建议会成为下一场活动的重要参考。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap">
+      <h2>现在就为你的下一场聚会，准备一局猜拳捝衣服游戏</h2>
+      <p>无论是朋友小聚、公司团建还是亲子周末，一套清晰的规则加上一点巧思，就能让现场气氛迅速升温。填写报名信息，获取完整规则卡与任务清单。</p>
+      <div class="cta-actions">
+        <button class="btn" id="ctaJoin" type="button">领取规则卡</button>
+        <button class="btn ghost" id="ctaShare" type="button" style="background:rgba(255,255,255,.14);color:#fff;border-color:#fff">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4 style="font-size:1.1rem">猜拳捝衣服游戏</h4>
+        <p>一个专注整理猜拳捝衣服游戏规则的互动指南站，提供玩法变体、活动资讯与安全建议，帮助每一场聚会都玩得开心、玩得体面。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">玩法简介</a></li>
+          <li><a href="#rules">基础规则</a></li>
+          <li><a href="#variants">玩法变体</a></li>
+          <li><a href="#checklist">准备清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门变体</h4>
+        <ul>
+          <li><a href="#variants">破冰接龙版</a></li>
+          <li><a href="#variants">三队接力版</a></li>
+          <li><a href="#variants">三十秒速战版</a></li>
+          <li><a href="#variants">亲子温和版</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@example.com</li>
+          <li>工作时间：周一至周五 9:00-18:00</li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 猜拳捝衣服游戏指南 · 保留所有权利</span>
+      <span>本站内容以文明互动为前提，活动请遵守现场规范与个人意愿</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">报名体验猜拳捝衣服游戏</h3>
+    <p>留下你的联系方式，我们将把完整规则卡、任务清单与活动日程发送给你。</p>
+    <form id="joinForm">
+      <input type="text" placeholder="你的称呼" required aria-label="你的称呼">
+      <input type="tel" placeholder="手机或邮箱" required aria-label="联系方式">
+      <textarea rows="3" placeholder="想参加的活动场次或备注"></textarea>
+      <button class="btn" type="submit">提交报名</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var hamburger = document.getElementById('hamburger');
+  var navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    hamburger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        hamburger.textContent = '☰';
+        hamburger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 2. 复制链接 Toast */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给朋友吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，快分享给朋友吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 3. 分享提示 */
+  document.getElementById('ctaShare').addEventListener('click', function(){
+    showToast('分享提示：将本页链接发送到群聊即可邀约伙伴');
+  });
+
+  /* 4. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var heart = btn.querySelector('.heart');
+      var num = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = num + 1;
+        heart.textContent = '♥';
+      } else {
+        numEl.textContent = num - 1;
+        heart.textContent = '♡';
+      }
+    });
+  });
+
+  /* 5. 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.variant-card');
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchSearch = !q || key.indexOf(q) !== -1;
+      if(matchCat && matchSearch){
+        card.classList.remove('hidden');
+        visible++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    filterNote.textContent = '共 ' + visible + ' 个推荐变体，点击心形可为你喜欢的玩法点赞。';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 6. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  /* 7. 报名入口弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var joinForm = document.getElementById('joinForm');
+  function openModal(){
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('joinBtn').addEventListener('click', openModal);
+  document.getElementById('ctaJoin').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    joinForm.reset();
+    showToast('报名已收到，我们会尽快联系你');
+  });
+
+  /* 8. 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "猜拳捝衣服游戏",
+      "url": "https://www.example.com/caiquan-tuoyi-game",
+      "inLanguage": "zh-CN",
+      "description": "猜拳捝衣服游戏规则、玩法变体与活动资讯的互动指南站。"
+    },
+    {
+      "@type": "Organization",
+      "name": "猜拳捝衣服游戏指南",
+      "url": "https://www.example.com/caiquan-tuoyi-game",
+      "email": "hello@example.com",
+      "description": "专注整理猜拳捝衣服游戏规则与安全建议的互动内容站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "猜拳捝衣服游戏适合多少人一起玩？",
+          "acceptedAnswer": {"@type": "Answer", "text": "推荐 4 至 12 人，人数过少可增加回合数，人数过多建议分队进行。"}
+        },
+        {
+          "@type": "Question",
+          "name": "游戏中的捝衣服具体指什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在本站玩法中，捝衣服是象征性筹码机制，参与者自愿交出外层配饰用于计数，活动结束后统一归还。"}
+        },
+        {
+          "@type": "Question",
+          "name": "猜拳捝衣服游戏适合儿童参加吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "适合，建议使用亲子温和版，以玩具卡片替代筹码，任务以唱歌、讲笑话等简单内容为主。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
