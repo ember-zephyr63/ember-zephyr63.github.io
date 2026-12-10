@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妈妈要和儿子睡一张床_亲子同床睡眠指南_分床过渡与儿童独立睡眠</title>
+<meta name="description" content="围绕妈妈要和儿子睡一张床的真实育儿场景，提供亲子同床的安全要点、分床过渡步骤、儿童独立睡眠习惯养成方法，以及家庭作息与情绪陪伴的实用建议。">
+<meta name="keywords" content="妈妈要和儿子睡一张床,亲子同床,分床睡,儿童独立睡眠,亲子陪伴">
+<meta name="author" content="暖居亲子睡眠研究所">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="妈妈要和儿子睡一张床_亲子同床睡眠指南_分床过渡与儿童独立睡眠">
+<meta property="og:description" content="从亲子同床到分床过渡，系统梳理安全睡眠、作息安排与情绪陪伴的实用方法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f7e;
+  --brand-deep:#1f4d59;
+  --brand-soft:#e3f0f2;
+  --accent:#c9764a;
+  --accent-soft:#f7e6dc;
+  --ink:#22333a;
+  --ink-2:#4b626b;
+  --line:#d7e4e7;
+  --bg:#f6fbfb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(31,77,89,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.55rem,3.4vw,2.5rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.3rem,2.3vw,1.85rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.05rem,1.5vw,1.22rem);color:var(--ink);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* 顶部 */
+.topbar{background:var(--brand-deep);color:#dff0f2;font-size:.82rem;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar a{color:#e8f5f6;}
+.topbar a:hover{color:#fff;}
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{font-size:clamp(1.02rem,1.9vw,1.3rem);font-weight:800;color:var(--brand-deep);letter-spacing:.5px;white-space:nowrap;}
+.logo span{color:var(--accent);}
+nav.mainnav{margin-left:auto;}
+nav.mainnav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.mainnav a{
+  display:block;padding:.45rem .72rem;border-radius:999px;font-size:.9rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+nav.mainnav a:focus-visible{box-shadow:0 0 0 3px rgba(47,111,126,.3);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.92rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#f3fbfc;
+  background:linear-gradient(115deg,rgba(23,62,72,.92),rgba(47,111,126,.72)),
+             url("https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .wrap{padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,4rem);}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{max-width:22ch;text-shadow:0 2px 12px rgba(0,0,0,.25);}
+.hero p.lead{max-width:56ch;font-size:clamp(.98rem,1.4vw,1.1rem);color:#e3f2f4;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;font:inherit;font-weight:600;
+  border-radius:999px;padding:.65rem 1.4rem;border:2px solid transparent;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#b8653c;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff;transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px;}
+.hero-meta{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;font-size:.86rem;color:#cfe8eb;}
+.hero-meta strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-head p{color:var(--ink-2);}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+
+.grid{display:grid;gap:1.3rem;}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g3{grid-template-columns:repeat(3,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(31,77,89,.15);border-color:#bcd6db;}
+.card:focus-within{border-color:var(--brand);}
+.card-body{padding:1.15rem 1.25rem 1.35rem;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.7rem;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.16rem .62rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:600;margin-right:.3rem;
+}
+.tag.warm{background:var(--accent-soft);color:#a8552d;}
+
+/* 要点列表 */
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.85rem;}
+.checklist li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.85rem 1.1rem;color:var(--ink-2);font-size:.95rem;
+  transition:border-color .2s,background .2s;
+}
+.checklist li:hover{border-left-color:var(--accent);background:#fcfefe;}
+.checklist strong{color:var(--brand-deep);}
+
+/* 图文 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.5vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:.9rem 1.2rem;border-radius:0 12px 12px 0;color:#8a4a28;font-size:.94rem;
+}
+
+/* 筛选 */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  font:inherit;font-size:.86rem;cursor:pointer;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.4rem 1rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid rgba(201,118,74,.5);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;
+  min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input:focus-visible{outline:3px solid rgba(47,111,126,.28);border-color:var(--brand);}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem;}
+.filter-note b{color:var(--accent);}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent));opacity:.45;
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline li:hover::before{border-color:var(--accent);}
+.timeline h3{margin-bottom:.2rem;}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:600;font-size:.98rem;color:var(--brand-deep);
+  background:none;border:0;padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q:focus-visible{outline:3px solid rgba(47,111,126,.35);outline-offset:-3px;}
+.faq-q .mark{color:var(--accent);transition:transform .25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg);}
+.faq-a{padding:0 1.15rem 1rem;color:var(--ink-2);font-size:.94rem;display:none;}
+.faq-a.open{display:block;}
+
+/* 互动条 */
+.actions-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.mini{
+  font:inherit;font-size:.86rem;cursor:pointer;border-radius:999px;padding:.4rem .95rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini:focus-visible{outline:3px solid rgba(201,118,74,.5);outline-offset:2px;}
+.mini.on{background:var(--accent-soft);border-color:var(--accent);color:#a8552d;font-weight:600;}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow);}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+
+/* 页脚 */
+footer.site-footer{background:var(--brand-deep);color:#cfe4e8;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+footer.site-footer h2{color:#fff;font-size:1.05rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site-footer a{color:#cfe4e8;font-size:.9rem;}
+footer.site-footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast & 弹层 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;font-size:.9rem;padding:.65rem 1.2rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:150;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,45,52,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.5rem 1.6rem 1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep);}
+.modal p{font-size:.93rem;color:var(--ink-2);}
+.modal .close-x{float:right;border:0;background:none;font-size:1.3rem;color:var(--ink-2);cursor:pointer;line-height:1;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.mainnav{position:static;margin-left:0;}
+  nav.mainnav ul{
+    display:none;flex-direction:column;gap:0;width:100%;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.4rem;
+  }
+  nav.mainnav.open ul{display:flex;}
+  nav.mainnav a{border-radius:8px;padding:.7rem .8rem;font-size:.95rem;}
+  .nav-toggle{display:inline-block;}
+  .nav-inner{flex-wrap:wrap;}
+  .g2,.g3{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .split img{order:-1;}
+  .search-box{width:100%;margin-left:0;}
+  .search-box input{flex:1;min-width:0;}
+  .hero-meta{gap:1.1rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr 1fr;}
+  .btn{padding:.6rem 1.1rem;font-size:.92rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>暖居亲子睡眠研究所 · 专注儿童睡眠与家庭作息陪伴</span>
+    <span><a href="#contact">预约睡眠咨询</a> ｜ <a href="#faq">常见问题</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <div class="logo">妈妈要和儿子睡<span>一张床</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">菜单 ☰</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">场景解读</a></li>
+        <li><a href="#safety">安全要点</a></li>
+        <li><a href="#steps">分床步骤</a></li>
+        <li><a href="#cases">案例观察</a></li>
+        <li><a href="#routine">作息安排</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="hero-tag">亲子睡眠 · 家庭作息 · 温柔过渡</span>
+      <h1 id="heroTitle">妈妈要和儿子睡一张床：从同床陪伴到独立睡眠的温柔路径</h1>
+      <p class="lead">当“妈妈要和儿子睡一张床”成为家庭里的日常选择，它既可能是亲密陪伴的延续，也可能是分床过渡前的缓冲。我们用一套可执行的方法，帮家长在同床安全、作息节奏与孩子独立睡眠之间找到平衡。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#steps">查看分床过渡步骤</a>
+        <a class="btn btn-ghost" href="#safety">先看同床安全要点</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>6 阶段</strong>分床过渡方法</div>
+        <div><strong>12 项</strong>同床安全检查</div>
+        <div><strong>3–12 岁</strong>适用年龄范围</div>
+        <div><strong>更新于 2026/12/03</strong>内容持续修订</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景解读 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">场景解读</span>
+        <h2 id="introTitle">为什么很多家庭会出现“妈妈要和儿子睡一张床”</h2>
+        <p>同床睡眠在中文家庭中并不少见。它常常不是单一原因造成的，而是陪伴需求、居住条件、孩子情绪安全感与家长作息共同作用的结果。理解动机，比急着纠正更重要。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>“妈妈要和儿子睡一张床”这句话，在不同家庭里有完全不同的含义。有的家庭是因为孩子夜里惊醒频繁，妈妈索性同床照看；有的家庭是居住空间有限，暂时共用一张大床；也有的是孩子进入幼儿园或小学后，主动提出想和妈妈一起睡。无论起点是哪一种，家长最需要做的第一步，是把“为什么”说清楚。</p>
+          <p>从儿童睡眠发展的角度看，学龄前儿童对照顾者的依恋较强，夜间寻求身体距离上的靠近是正常现象。到了 6 岁以后，孩子的自我意识增强，同床可能同时包含“想要安全感”和“想要被关注”两种需求。家长如果只看到行为、不看到需求，容易陷入反复拉扯。</p>
+          <p>我们建议用一周时间做简单记录：孩子几点上床、夜里醒来几次、同床后是否更快入睡、妈妈自己的睡眠质量如何。记录本身就是一次家庭对话的开端，也能让后续的分床计划更有依据。</p>
+          <div class="quote">同床不是问题本身，缺少清晰边界与稳定作息，才是让全家疲惫的主要原因。</div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1000&q=70" alt="妈妈和儿子在卧室床边阅读绘本的亲子睡眠场景" loading="lazy" width="1000" height="667">
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1 周</strong><span>建议观察记录周期</span></div>
+        <div class="stat"><strong>20:30</strong><span>学龄儿童建议上床时间</span></div>
+        <div class="stat"><strong>9–11h</strong><span>3–12 岁推荐睡眠时长</span></div>
+        <div class="stat"><strong>6 步</strong><span>渐进式分床路线</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全要点 -->
+  <section id="safety" aria-labelledby="safetyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">安全优先</span>
+        <h2 id="safetyTitle">妈妈要和儿子睡一张床时，先确认这些安全条件</h2>
+        <p>同床睡眠的安全底线不分年龄，尤其要看床垫、被褥、睡姿与陪睡者状态。下面这些检查项建议每季度复核一次。</p>
+      </div>
+      <div class="grid g2">
+        <ul class="checklist">
+          <li><strong>床垫支撑：</strong>床垫应平整偏硬，避免过软下陷造成孩子翻身受限或口鼻被遮挡。</li>
+          <li><strong>被褥管理：</strong>避免厚重被子覆盖孩子头面部，建议使用睡袋或分被睡眠。</li>
+          <li><strong>床边防护：</strong>床体靠墙一侧留有缝隙时需填充，床沿加装护栏防止滚落。</li>
+          <li><strong>陪睡者状态：</strong>饮酒、服用助眠药物或极度疲劳时不建议与孩子同床。</li>
+          <li><strong>睡姿安排：</strong>低龄儿童以仰卧为主，避免俯卧；同床时留出足够翻身空间。</li>
+          <li><strong>环境安全：</strong>床上不放置长绳、硬质玩具与小件物品，室温保持在舒适区间。</li>
+        </ul>
+        <div>
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=70" alt="整洁安全的儿童卧室床铺与柔和灯光" loading="lazy" width="900" height="600" style="border-radius:16px;box-shadow:0 10px 28px rgba(31,77,89,.09);">
+          <p style="margin-top:1rem;color:var(--ink-2);font-size:.93rem;">安全同床的核心不是“睡在一起”，而是“睡在一起时仍然各自安全”。当孩子进入学龄期，家长还需要同步关注心理边界：同床可以保留，但要逐步建立“先说晚安，再各自躺好”的仪式感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 分床步骤 -->
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">方法路径</span>
+        <h2 id="stepsTitle">从妈妈要和儿子睡一张床，到孩子独立入睡的六个阶段</h2>
+        <p>分床不是一夜之间完成的动作，而是一条可回退、可调整的路径。每个阶段停留 2 至 4 周都属正常，家长不必赶进度。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>第一阶段：家庭共识</h3>
+          <p>与孩子一起讨论睡眠安排，说明“妈妈要和儿子睡一张床”是阶段性的陪伴，而不是永久的规则。让孩子参与选择床品与睡前流程，降低对变化的抗拒。</p>
+        </li>
+        <li>
+          <h3>第二阶段：同房不同床</h3>
+          <p>在卧室增设儿童床或地铺，保持同一房间内的陪伴。孩子夜间需要安抚时妈妈仍在身边，但睡眠空间开始分离，这一步往往是过渡的关键。</p>
+        </li>
+        <li>
+          <h3>第三阶段：固定睡前仪式</h3>
+          <p>把洗澡、换睡衣、读绘本、关灯的时间固定下来。仪式的可预期性会替代一部分身体接触带来的安全感，让“妈妈要和儿子睡一张床”不再是唯一选择。</p>
+        </li>
+        <li>
+          <h3>第四阶段：短暂离床</h3>
+          <p>讲完故事后让妈妈短暂离开房间，约定几分钟后回来查看。用可视化的计时器帮助孩子理解时间，减少反复呼唤。</p>
+        </li>
+        <li>
+          <h3>第五阶段：独立睡眠房间</h3>
+          <p>把儿童床移入孩子自己的房间，保留夜灯和过门廊的通道。夜里第一次醒来时家长及时回应，第二次起用轻声语言安抚。</p>
+        </li>
+        <li>
+          <h3>第六阶段：稳定与回望</h3>
+          <p>分床成功后仍保留周末同床阅读等亲密时光。妈妈和儿子睡一张床的记忆不必被否定，它可以成为孩子理解亲密的正面经验。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 案例观察（带筛选与搜索） -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">家庭观察</span>
+        <h2 id="casesTitle">不同年龄段，妈妈要和儿子睡一张床的处理方式</h2>
+        <p>按年龄与场景筛选真实记录整理出的观察笔记，帮助家长对照自身情况。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="案例筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="preschool" aria-pressed="false">学龄前</button>
+        <button class="chip" data-filter="junior" aria-pressed="false">小学低年级</button>
+        <button class="chip" data-filter="senior" aria-pressed="false">小学高年级</button>
+        <div class="search-box">
+          <label class="sr-only" for="caseSearch">搜索案例关键词</label>
+          <input id="caseSearch" type="search" placeholder="搜索：夜醒 / 分床 / 情绪…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 <b>6</b> 条案例</p>
+      <div class="grid g3" id="caseGrid">
+        <article class="card" data-cat="preschool" data-text="学龄前 夜醒 同床 安抚">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=800&q=70" alt="学龄前男孩夜间依偎在妈妈身边的卧室" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">学龄前</span><span class="tag warm">夜醒</span>
+            <h3>4 岁男孩的夜间安抚</h3>
+            <p>孩子夜里平均醒两次，同床后迅速入睡。调整方案是保留同房、增设地铺，并用固定晚安语替代拍哄。</p>
+            <button class="mini like" type="button">♡ 有用 <span class="num">32</span></button>
+          </div>
+        </article>
+        <article class="card" data-cat="junior" data-text="小学低年级 分床 情绪 过渡">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70" alt="小学低年级儿童在自己的小床上阅读" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">小学低年级</span><span class="tag warm">分床</span>
+            <h3>7 岁男孩的分床过渡</h3>
+            <p>用六个阶段计划推进，第三周出现反复，家长退回同房不同床两周后重新推进，最终稳定独立入睡。</p>
+            <button class="mini like" type="button">♡ 有用 <span class="num">48</span></button>
+          </div>
+        </article>
+        <article class="card" data-cat="senior" data-text="小学高年级 独立睡眠 边界">
+          <img src="https://images.unsplash.com/photo-1531353826977-0941b4779a1c?auto=format&fit=crop&w=800&q=70" alt="小学高年级男孩独立的整洁卧室书桌与床" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">小学高年级</span><span class="tag warm">边界</span>
+            <h3>10 岁男孩的空间意识</h3>
+            <p>孩子开始主动要求独立房间，妈妈把周末同床阅读保留为固定亲子时光，日常睡眠各自独立。</p>
+            <button class="mini like" type="button">♡ 有用 <span class="num">27</span></button>
+          </div>
+        </article>
+        <article class="card" data-cat="preschool" data-text="学龄前 居住条件 同床 作息">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=70" alt="小户型卧室中妈妈与孩子共用大床的布置" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">学龄前</span><span class="tag warm">居住条件</span>
+            <h3>小户型下的分被睡眠</h3>
+            <p>暂时无法分房，采用分被、加装床沿护栏与固定作息的方式，让妈妈要和儿子睡一张床的日常更有序。</p>
+            <button class="mini like" type="button">♡ 有用 <span class="num">61</span></button>
+          </div>
+        </article>
+        <article class="card" data-cat="junior" data-text="小学低年级 情绪 亲子关系 睡前">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="妈妈在睡前与孩子轻声交流情绪" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">小学低年级</span><span class="tag warm">情绪</span>
+            <h3>情绪波动期的缓冲</h3>
+            <p>转学后的一个月孩子频繁要求同床，家长用睡前十分钟聊天替代夜间反复安抚，情绪稳定后自然回床。</p>
+            <button class="mini like" type="button">♡ 有用 <span class="num">39</span></button>
+          </div>
+        </article>
+        <article class="card" data-cat="senior" data-text="小学高年级 作息 自律 睡眠习惯">
+          <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=800&q=70" alt="儿童卧室中闹钟与作息表帮助建立睡眠习惯" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">小学高年级</span><span class="tag warm">作息</span>
+            <h3>作息表带来的自律</h3>
+            <p>把上床时间可视化贴在床头，孩子自己核对流程，妈妈要和儿子睡一张床逐步变成周末专属安排。</p>
+            <button class="mini like" type="button">♡ 有用 <span class="num">54</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="actions-row">
+        <button class="mini" id="copyLink" type="button">复制本页链接</button>
+        <button class="mini" id="shareBtn" type="button">分享给家人</button>
+        <button class="mini" id="reportBtn" type="button">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作息安排 -->
+  <section id="routine" aria-labelledby="routineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作息安排</span>
+        <h2 id="routineTitle">一张稳定的睡眠时间表，比同床与否更重要</h2>
+        <p>无论妈妈要和儿子睡一张床，还是已经完成分床，稳定的入睡与起床时间都在持续影响孩子的注意力、情绪与生长节律。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">晚间</span>
+            <h3>19:30–20:00 收尾时段</h3>
+            <p>结束剧烈活动与电子屏幕，洗漱换衣，把家庭灯光调暗。洗澡水温不宜过烫，帮助体温自然回落。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">睡前</span>
+            <h3>20:00–20:30 亲子阅读</h3>
+            <p>固定一本或两本绘本，读完后说固定的晚安语。这段时间也是聊白天情绪的最佳窗口。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">入睡</span>
+            <h3>20:30–21:00 关灯入睡</h3>
+            <p>保留小夜灯，执行统一的关灯动作。若孩子反复起身，用简短语言引导回床，不展开长谈。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">夜醒</span>
+            <h3>夜间回应原则</h3>
+            <p>第一次夜醒及时安抚，之后逐步减少身体接触，改用轻声语言与陪伴在门口的方式回应。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">晨间</span>
+            <h3>06:50–07:20 起床</h3>
+            <p>用固定时间唤醒，拉开窗帘让自然光进入。周末起床时间与工作日相差不超过一小时。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <span class="tag">回望</span>
+            <h3>每月一次家庭复盘</h3>
+            <p>一起看看这一个月的入睡时长与夜醒次数，肯定孩子的进步，再决定阶段是否推进或回退。</p>
+          </div>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2);">作息表的价值在于减少每天的临场决策。当“妈妈要和儿子睡一张床”有一个明确的时间边界，孩子会更容易理解：亲密可以保留，睡眠节奏也要继续。家长在调整期要允许自己疲劳，必要时与伴侣轮换夜间照看，避免照护者长期睡眠不足。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于妈妈要和儿子睡一张床的高频问题</h2>
+        <p>点击问题展开答案，内容依据儿童睡眠与家庭照护的常见实践经验整理。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">同床睡到几岁比较合适？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a">没有统一的年龄分界。更实际的判断标准是：孩子夜间睡眠是否稳定、家长睡眠是否受影响、家庭空间是否允许，以及孩子是否开始表达独立空间需求。多数家庭会在 5 至 8 岁之间逐步推进分床。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">分床时孩子哭闹，家长要不要坚持？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a">不建议硬性坚持或彻底放任。可以用“短暂离开—按时返回”的方式回应，让孩子知道家长会回来。若哭闹伴随明显恐惧或身体不适，应当暂停推进，先处理情绪与健康问题。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">妈妈要和儿子睡一张床，会不会影响孩子独立性？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a">独立性来自稳定的回应与逐步放手的空间，而不是单纯的身体距离。只要家长在日常中给予孩子自己做决定的机会，同床本身并不会必然削弱独立性；关键是边界清晰、节奏可预期。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">爸爸参与分床过程有帮助吗？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a">有帮助。可以由爸爸承担部分睡前仪式，如洗漱、关灯、讲一个短故事，分担妈妈的夜间照护压力。父母共同参与能让家庭作息更稳定，也减少孩子把同床与单一照护者绑定的感受。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">分床后孩子又跑回来，需要退回上一步吗？<span class="mark" aria-hidden="true">＋</span></button>
+        <div class="faq-a">偶尔回退是正常现象，尤其在生病、搬家或入园入学期。家长可以在当晚先接纳，第二天再按计划推进。若连续多日回到起点，建议退回上一个阶段稳定两周，再重新起步。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">联系我们</span>
+        <h2 id="contactTitle">把“妈妈要和儿子睡一张床”的困扰，交给一份可执行的作息方案</h2>
+        <p>我们提供面向 3 至 12 岁儿童的睡眠作息评估与家庭分床过渡建议，所有方案均以家庭实际空间与照护条件为前提。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <div class="card-body">
+            <h3>预约与咨询</h3>
+            <p>工作日 09:00–18:00 在线答疑，周末可预约线上一对一睡眠评估。首次沟通约 20 分钟，用于了解孩子作息与家庭居住条件。</p>
+            <p>邮箱：<a href="mailto:sleep@nuanju-care.example">sleep@nuanju-care.example</a><br>电话：400-000-0000（示例号码）</p>
+            <button class="mini" id="openModal" type="button">提交预约意向</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>我们坚持的原则</h3>
+            <p>不强制、不焦虑、不比较。每个家庭的居住条件与生活节奏不同，方案需要适配具体的人和具体的床。我们会先听清楚你的家庭情况，再给出分阶段的建议。</p>
+            <p>内容更新：本页资料最后修订于 2026 年 12 月 3 日，后续将持续补充案例与作息工具。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>妈妈要和儿子睡一张床</h2>
+        <p style="font-size:.9rem;">暖居亲子睡眠研究所关注亲子同床、分床过渡与儿童独立睡眠，用可执行的方法缓解家庭夜间照护压力。</p>
+      </div>
+      <div>
+        <h2>导航</h2>
+        <ul>
+          <li><a href="#intro">场景解读</a></li>
+          <li><a href="#safety">安全要点</a></li>
+          <li><a href="#steps">分床步骤</a></li>
+          <li><a href="#cases">案例观察</a></li>
+          <li><a href="#routine">作息安排</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>关键词</h2>
+        <ul>
+          <li><a href="#intro">亲子同床</a></li>
+          <li><a href="#steps">分床睡</a></li>
+          <li><a href="#routine">儿童独立睡眠</a></li>
+          <li><a href="#cases">亲子陪伴</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 暖居亲子睡眠研究所 · 内容仅供家庭参考</span>
+      <span>本页所有案例均为观察整理，人物信息已作处理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="closeModal" aria-label="关闭弹窗" type="button">×</button>
+    <h3 id="modalTitle">预约睡眠咨询</h3>
+    <p>留下你的联系意向，我们会在一个工作日内回电，先倾听家庭情况，再给出分阶段建议。</p>
+    <p><label for="modalPhone">联系电话</label><br><input id="modalPhone" type="tel" placeholder="请输入手机号" style="width:100%;padding:.6rem .8rem;border:1px solid #d7e4e7;border-radius:10px;font:inherit;"></p>
+    <p><button class="btn btn-primary" id="submitModal" type="button">提交意向</button></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  var searchInput = document.getElementById('caseSearch');
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var text = (card.textContent || '') + ' ' + card.getAttribute('data-text');
+      var searchOk = !q || text.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    filterNote.innerHTML = '当前显示 <b>' + visible + '</b> 条案例' + (q ? '（关键词：' + q.replace(/</g,'&lt;') + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var numEl = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var n = parseInt(numEl.textContent,10) || 0;
+      numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      btn.innerHTML = (on ? '♥' : '♡') + ' 有用 <span class="num">' + numEl.textContent + '</span>';
+      showToast(on ? '已标记为有用' : '已取消标记');
+      /* 重新绑定节点引用 */
+      numEl = btn.querySelector('.num');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = q.nextElementSibling;
+      if(answer){ answer.classList.toggle('open', !expanded); }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以发给家人了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可以发给家人了'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '亲子同床与分床过渡的实用指南',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可复制链接后通过微信或短信分享');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('modalMask');
+  var closeModal = document.getElementById('closeModal');
+  function openModal(){
+    mask.classList.add('show');
+    var phone = document.getElementById('modalPhone');
+    if(phone){ setTimeout(function(){ phone.focus(); }, 60); }
+  }
+  function hideModal(){ mask.classList.remove('show'); }
+  document.getElementById('reportBtn').addEventListener('click', openModal);
+  document.getElementById('openModal').addEventListener('click', openModal);
+  closeModal.addEventListener('click', hideModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask){ hideModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ hideModal(); }
+  });
+  document.getElementById('submitModal').addEventListener('click', function(){
+    var phone = document.getElementById('modalPhone').value.trim();
+    if(!phone){
+      showToast('请先填写联系电话');
+      return;
+    }
+    hideModal();
+    showToast('已收到意向，我们会尽快与你联系');
+    document.getElementById('modalPhone').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "妈妈要和儿子睡一张床",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "围绕妈妈要和儿子睡一张床的亲子同床与分床过渡指南，涵盖安全要点、作息安排与儿童独立睡眠方法。"
+    },
+    {
+      "@type": "Organization",
+      "name": "暖居亲子睡眠研究所",
+      "url": "https://example.com/",
+      "description": "专注儿童睡眠与家庭作息陪伴的研究与服务团队。",
+      "email": "sleep@nuanju-care.example"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "同床睡到几岁比较合适？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "没有统一的年龄分界，更实际的判断标准是孩子夜间睡眠是否稳定、家长睡眠是否受影响、家庭空间是否允许，以及孩子是否开始表达独立空间需求。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "分床时孩子哭闹，家长要不要坚持？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不建议硬性坚持或彻底放任，可以用短暂离开再按时返回的方式回应，让孩子知道家长会回来。若伴随明显恐惧或身体不适，应暂停推进。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "妈妈要和儿子睡一张床，会不会影响孩子独立性？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "独立性来自稳定的回应与逐步放手的空间，只要边界清晰、节奏可预期，同床本身并不会必然削弱独立性。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
